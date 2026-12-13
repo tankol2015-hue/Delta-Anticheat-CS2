@@ -180,6 +180,6 @@ DLL_THIRD_PARTY, OVERLAY_SUSPECT, BLACKLISTED_PROCESS, VERDICT.
 
 ## Контакты
 
-Сайт: deltacorepro.netlify.app
+Сайт: [deltacorepro.netlify.app](https://deltacorepro.netlify.app/)
 Почта: deltacore.org@gmail.com
 Telegram: @Arbatreck_delta
